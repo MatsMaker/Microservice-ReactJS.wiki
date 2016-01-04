@@ -2,7 +2,7 @@
 
 ## install dependence
 mr_dir/ npm install
-mr_dir/ boser install
+mr_dir/ bower install
 
 ## Run
 mr_dir/ gulp
