@@ -2,6 +2,7 @@
 
 ## install dependence
 mr_dir/ npm install
+
 mr_dir/ bower install
 
 ## Run
@@ -11,6 +12,7 @@ mr_dir/ gulp
 
 ## install dependence
 Need working mongodb server
+
 mr_dir/servers/ npm isntall
 
 ##Run
