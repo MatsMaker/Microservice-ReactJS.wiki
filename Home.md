@@ -15,5 +15,7 @@ mr_dir/servers/ npm isntall
 
 ##Run
 mr_dir/servers/contacts/ node app
+
 mr_dir/servers/provide/ node app
+
 mr_dir/servers/services/ node app
